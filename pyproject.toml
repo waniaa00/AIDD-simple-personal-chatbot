@@ -1,0 +1,13 @@
+[project]
+name = "chatbot"
+version = "0.1.0"
+description = "Personal Chatbot with Memory using Chainlit and openai-agents"
+requires-python = ">=3.10"
+dependencies = [
+    "chainlit>=1.3.0",
+    "openai-agents>=0.1.0",
+    "python-dotenv>=1.0.0"
+]
+
+[tool.uv]
+dev-dependencies = []
